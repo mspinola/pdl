@@ -2,12 +2,12 @@
  "meta": {
   "league": "PDL",
   "seasons": "2000-2026",
-  "trades": 416,
-  "trades_mfl": 318,
+  "trades": 417,
+  "trades_mfl": 319,
   "trades_archive": 98,
   "owners": 17,
-  "players_moved": 486,
-  "picks_moved": 348,
+  "players_moved": 487,
+  "picks_moved": 349,
   "incomplete_records": 24,
   "possible_pairings": 135
  },
@@ -51,20 +51,20 @@
   },
   {
    "owner": "Blitzkrieg",
-   "trades": 22,
+   "trades": 23,
    "seasons": 27,
-   "per_season": 0.81,
+   "per_season": 0.85,
    "seasons_with_a_trade": 13,
-   "distinct_partners": 10,
+   "distinct_partners": 11,
    "possible_partners": 16,
    "top_partner": "Manic Moose",
    "top_partner_trades": 7,
    "first_season": 2000,
    "last_season": 2026,
-   "net_picks": 6,
+   "net_picks": 5,
    "players_out": 11,
-   "picks_out": 4,
-   "players_in": 8,
+   "picks_out": 5,
+   "players_in": 9,
    "picks_in": 10,
    "partners": {
     "Manic Moose": 7,
@@ -76,7 +76,8 @@
     "Beers": 3,
     "Texas Nashvillians": 2,
     "Couchfire": 2,
-    "F-Jackie": 1
+    "F-Jackie": 1,
+    "Dunbar Dogs": 1
    },
    "note": ""
   },
@@ -209,21 +210,21 @@
   },
   {
    "owner": "Dunbar Dogs",
-   "trades": 39,
+   "trades": 40,
    "seasons": 27,
-   "per_season": 1.44,
+   "per_season": 1.48,
    "seasons_with_a_trade": 20,
-   "distinct_partners": 12,
+   "distinct_partners": 13,
    "possible_partners": 16,
    "top_partner": "Scooter's Boozers",
    "top_partner_trades": 7,
    "first_season": 2000,
    "last_season": 2026,
-   "net_picks": 3,
-   "players_out": 24,
+   "net_picks": 4,
+   "players_out": 25,
    "picks_out": 18,
    "players_in": 11,
-   "picks_in": 21,
+   "picks_in": 22,
    "partners": {
     "Manic Moose": 6,
     "Scooter's Boozers": 7,
@@ -236,7 +237,8 @@
     "Texas Nashvillians": 4,
     "Couchfire": 5,
     "Iron City Pounders": 1,
-    "Carter's Commandos": 1
+    "Carter's Commandos": 1,
+    "Blitzkrieg": 1
    },
    "note": ""
   },
@@ -1735,7 +1737,7 @@
   },
   {
    "season": 2026,
-   "trades": 31,
+   "trades": 32,
    "source": "MFL"
   }
  ],
@@ -1863,7 +1865,7 @@
   {
    "a": "Blitzkrieg",
    "b": "Dunbar Dogs",
-   "trades": 0,
+   "trades": 1,
    "shared_seasons": 27
   },
   {
@@ -14855,6 +14857,36 @@
      "origin_franchise": "0002",
      "year": 2028,
      "round": 1
+    }
+   ],
+   "by_commish": false,
+   "comments": "",
+   "source": "mfl",
+   "assets_known": true,
+   "incomplete": false
+  },
+  {
+   "season": 2026,
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "timestamp": 1796129749,
+   "team_a": "Blitzkrieg",
+   "team_b": "Dunbar Dogs",
+   "a_gave": [
+    {
+     "kind": "pick",
+     "label": "2027 R2",
+     "origin_franchise": "0013",
+     "year": 2027,
+     "round": 2
+    }
+   ],
+   "b_gave": [
+    {
+     "kind": "player",
+     "id": "12186",
+     "label": "Diggs, Stefon",
+     "position": "WR"
     }
    ],
    "by_commish": false,

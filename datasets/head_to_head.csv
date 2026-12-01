@@ -2,23 +2,23 @@ owner_a,owner_b,games,a_wins,b_wins,ties,a_points,b_points,shared_seasons,could_
 Blitzkrieg,Da Funk,58,31,26,1,5506.5,5023.0,27,yes
 F-Jackie,Manic Moose,58,16,42,0,5348.1,6209.2,27,yes
 Carter's Commandos,OakalDoakals,56,28,28,0,4657.7,4710.7,26,yes
-Ho Train,Otters,54,29,25,0,4984.0,5230.9,27,yes
+Ho Train,Otters,55,29,26,0,5055.3,5353.9,27,yes
+Da Funk,Manic Moose,53,16,37,0,4619.2,5812.9,27,yes
 Ho Train,Karpet Munchers,53,23,29,1,4829.4,5200.4,27,yes
-Da Funk,Manic Moose,52,15,37,0,4496.2,5734.1,27,yes
 Karpet Munchers,Otters,52,23,29,0,4744.7,5073.8,27,yes
 Beers,Scooter's Boozers,51,26,25,0,4582.9,4482.3,26,yes
 Ho Train,Iron City Pounders,51,24,26,1,4810.8,4756.0,27,yes
+Blitzkrieg,F-Jackie,50,25,25,0,4082.3,4614.0,27,yes
 Blitzkrieg,Manic Moose,50,13,37,0,4044.0,5235.0,27,yes
-Blitzkrieg,F-Jackie,49,24,25,0,3949.1,4513.3,27,yes
+Carter's Commandos,Tally Wackers,49,16,33,0,3838.0,4380.2,27,yes
 Da Funk,F-Jackie,49,28,19,2,4771.5,4203.0,27,yes
 Dunbar Dogs,Tally Wackers,49,19,30,0,3863.5,4416.1,27,yes
-Carter's Commandos,Tally Wackers,48,15,33,0,3684.9,4294.8,27,yes
-Iron City Pounders,Karpet Munchers,48,21,27,0,4172.3,4601.2,27,yes
+Iron City Pounders,Karpet Munchers,49,22,27,0,4267.6,4678.3,27,yes
 Iron City Pounders,Otters,48,17,31,0,4376.3,5163.7,27,yes
+Beers,Texas Nashvillians,47,32,15,0,4477.3,4052.6,26,yes
+Dunbar Dogs,OakalDoakals,47,34,13,0,4415.7,3432.7,26,yes
 OakalDoakals,Tally Wackers,47,26,21,0,4081.7,4239.1,26,yes
-Beers,Texas Nashvillians,46,32,14,0,4408.6,3913.8,26,yes
 Carter's Commandos,Dunbar Dogs,46,24,22,0,3795.8,3862.4,27,yes
-Dunbar Dogs,OakalDoakals,46,33,13,0,4316.9,3338.0,26,yes
 Scooter's Boozers,Texas Nashvillians,46,23,23,0,3937.1,3698.3,27,yes
 Otters,Texas Nashvillians,36,20,16,0,3425.3,3430.5,27,yes
 Beers,Bunchalosers,34,13,21,0,2207.0,2348.0,17,yes
@@ -69,12 +69,12 @@ Beers,Couchfire,18,11,7,0,2194.2,1999.6,9,yes
 Beers,F-Jackie,18,10,8,0,1841.4,1779.6,26,yes
 Beers,Tally Wackers,18,10,8,0,1745.7,1613.5,26,yes
 Blitzkrieg,Ho Train,18,5,13,0,1588.6,1736.4,27,yes
+Couchfire,Scooter's Boozers,18,10,8,0,1982.7,1923.8,9,yes
 Da Funk,Ho Train,18,9,9,0,1507.3,1594.1,27,yes
 Bunchalosers,Ho Train,17,4,13,0,1054.0,1376.0,18,yes
 Carter's Commandos,Ho Train,17,5,12,0,1517.7,1995.6,27,yes
 Carter's Commandos,Karpet Munchers,17,5,12,0,1413.4,1538.3,27,yes
 Carter's Commandos,Texas Nashvillians,17,9,8,0,1514.2,1481.1,27,yes
-Couchfire,Scooter's Boozers,17,9,8,0,1848.7,1821.8,9,yes
 F-Jackie,Texas Nashvillians,17,7,9,1,1465.3,1531.1,27,yes
 Ho Train,Tally Wackers,17,7,10,0,1612.2,1654.5,27,yes
 Karpet Munchers,OakalDoakals,17,11,6,0,1665.3,1410.5,26,yes

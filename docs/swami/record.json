@@ -189,9 +189,72 @@
     "w": 5,
     "l": 3,
     "scored": "2026-11-24"
+   },
+   "12": {
+    "picks": [
+     {
+      "game": "Carter's Commandos at Tally Wackers",
+      "pick": "Carter's Commandos",
+      "winner": "Carter's Commandos",
+      "score": "153.1-85.4",
+      "result": "right"
+     },
+     {
+      "game": "OakalDoakals at Dunbar Dogs",
+      "pick": "Dunbar Dogs",
+      "winner": "Dunbar Dogs",
+      "score": "94.7-98.8",
+      "result": "right"
+     },
+     {
+      "game": "Da Funk at Manic Moose",
+      "pick": "Da Funk",
+      "winner": "Da Funk",
+      "score": "123-78.8",
+      "result": "right"
+     },
+     {
+      "game": "Blitzkrieg at F-Jackie",
+      "pick": "Blitzkrieg",
+      "winner": "Blitzkrieg",
+      "score": "133.2-100.7",
+      "result": "right"
+     },
+     {
+      "game": "Scooter's Boozers at Couchfire",
+      "pick": "Scooter's Boozers",
+      "winner": "Couchfire",
+      "score": "102-134",
+      "result": "wrong"
+     },
+     {
+      "game": "Beers at Texas Nashvillians",
+      "pick": "Texas Nashvillians",
+      "winner": "Texas Nashvillians",
+      "score": "68.7-138.8",
+      "result": "right"
+     },
+     {
+      "game": "Ho Train at Otters",
+      "pick": "Otters",
+      "winner": "Otters",
+      "score": "71.3-123",
+      "result": "right"
+     },
+     {
+      "game": "Karpet Munchers at Iron City Pounders",
+      "pick": "Iron City Pounders",
+      "winner": "Iron City Pounders",
+      "score": "77.1-95.3",
+      "result": "right"
+     }
+    ],
+    "w": 7,
+    "l": 1,
+    "scored": "2026-12-01"
    }
   },
-  "w": 15,
-  "l": 9
+  "w": 22,
+  "l": 10
  }
 }

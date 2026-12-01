@@ -12303,5 +12303,35 @@
   "source": "mfl",
   "assets_known": true,
   "incomplete": false
+ },
+ {
+  "season": 2026,
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "timestamp": 1796129749,
+  "team_a": "Blitzkrieg",
+  "team_b": "Dunbar Dogs",
+  "a_gave": [
+   {
+    "kind": "pick",
+    "label": "2027 R2",
+    "origin_franchise": "0013",
+    "year": 2027,
+    "round": 2
+   }
+  ],
+  "b_gave": [
+   {
+    "kind": "player",
+    "id": "12186",
+    "label": "Diggs, Stefon",
+    "position": "WR"
+   }
+  ],
+  "by_commish": false,
+  "comments": "",
+  "source": "mfl",
+  "assets_known": true,
+  "incomplete": false
  }
 ]

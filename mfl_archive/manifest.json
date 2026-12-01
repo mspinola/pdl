@@ -1,6 +1,6 @@
 {
  "league": "PDL",
- "captured": "2026-11-24T23:45:11+00:00",
+ "captured": "2026-12-01T17:41:35+00:00",
  "source": "MyFantasyLeague export API",
  "note": "Responses stored verbatim. Everything derived is rebuilt from these files. Not available without a commissioner login, and therefore absent: message board, calendar, polls.",
  "seasons": {
@@ -4492,19 +4492,19 @@
     },
     "future_draft_picks.json": {
      "bytes": 26247,
-     "sha256": "61a4d9ef2d4efbfaa28338d96f95b7d4be3236c81976f19215693021b23f7ffc"
+     "sha256": "9ac2a11ecca1979e319dbe16966378394f10b1659f6bf7a49f57ddc05b11c440"
     },
     "league.json": {
      "bytes": 7451,
-     "sha256": "e698f67ecdcc149d6b9bd4d081abc146efaec823b10b1059b0c4a95c635e5ada"
+     "sha256": "24b53c6d89306f6b1a0e4d19f3f9d99f2c966ff6df7f7d4d66162989f6abf2c6"
     },
     "player_scores.json": {
-     "bytes": 23409,
-     "sha256": "c776b384aa003da8cdca29f0e26121056a8da04c4e9cbc36be288ad7d8e162a0"
+     "bytes": 28783,
+     "sha256": "ae57231ee624e762fee83c496afafa9a7ae981720ecdd538b05b4d58400f10c6"
     },
     "players.json": {
-     "bytes": 190625,
-     "sha256": "c6abf47796233881e735981e51449b96743824d76c85808cee11d49404ada2a1"
+     "bytes": 191364,
+     "sha256": "2f6c956a5b7a424c1a151bbfa657209a8f9df47a8351ba4c3f02a1bc00b0da47"
     },
     "playoff_bracket_1.json": {
      "bytes": 372,
@@ -4519,28 +4519,28 @@
      "sha256": "6a29a30cad514118e396cb533c3a92bbaee759d4a3d72280125b5b3057d7e39d"
     },
     "rosters.json": {
-     "bytes": 11710,
-     "sha256": "d6b71d3d77760c0cbf7be2d5d41f8c8d93a656532b5e89e5a1a70e281190cd1e"
+     "bytes": 11644,
+     "sha256": "7a1b76707274422c1f1287584428750445919fc75addfc2f1de76f33351e4fc8"
     },
     "rules.json": {
      "bytes": 8741,
      "sha256": "51acba340dd6bf749d73e9a930d9c217099ead6d448b165666d504ab94254c13"
     },
     "schedule.json": {
-     "bytes": 14695,
-     "sha256": "0c0b2e5da2c5f7e98e1b8f852573be4690f342344da11d8cdd4259dbff28f139"
+     "bytes": 14663,
+     "sha256": "594b825fcaed4e1a3dd381e88de25589ae05683e61f2bf9abf9ff464909b02c9"
     },
     "standings.json": {
-     "bytes": 2772,
-     "sha256": "66ef446c90d1a71a9f3a612ac03f3284620c64521f102c2ba66cb7ce82513828"
+     "bytes": 2773,
+     "sha256": "d9642a5bb71a909d52d4b5125992740a42baf2e656ef3891973f14adb0b11adf"
     },
     "transactions.json": {
-     "bytes": 35987,
-     "sha256": "f0d50134a10ed4000f3fd965b7838037295096b717d540d887ac57429c808e3e"
+     "bytes": 37094,
+     "sha256": "e8968f6eee87848baa5aa805deea33be1015eb896543ad838984e651a166698b"
     },
     "transactions_trade.json": {
-     "bytes": 6200,
-     "sha256": "3475aebb1dd5418a596dd5a6196aa74557065f7846b6c9255b5b37fb584b54db"
+     "bytes": 6387,
+     "sha256": "c23d6e774cc0ad14de54f3fdff2e1a4da263fe437ed7b0285daf864bdbb92ac2"
     },
     "weekly_results.json": {
      "bytes": 26304,
@@ -4548,47 +4548,51 @@
     },
     "weeks/player_scores_w01.json": {
      "bytes": 28419,
-     "sha256": "27517fe3dfd21f76258f24f1a739f877d88c4a65de35a317e394dfff37738a2f"
+     "sha256": "b5b8b6bcedea621ea4a6852d35041b4cae687a433626fc88f1c20441a8802be4"
     },
     "weeks/player_scores_w02.json": {
      "bytes": 28520,
-     "sha256": "6f079c8917a9cf57b054f5b9f018300ed93a395fbdde971edc48931d06de8507"
+     "sha256": "d0112eab349587873c7b58db63ba3dfa0c9fc937798cd3c754774a26145cda2b"
     },
     "weeks/player_scores_w03.json": {
      "bytes": 28319,
-     "sha256": "128cf3be3fa6d53bbfa317f5dc0456c0d4e961254fe276874b0455659c5e2d7b"
+     "sha256": "ca92c1f9a6ff40e7e3177909e25d0a081c1480baa7c831b93a7820342bd8ffeb"
     },
     "weeks/player_scores_w04.json": {
      "bytes": 27618,
-     "sha256": "88871b75749d3f40172093adae435d1cfd14e96ef781c061deb3844446ded752"
+     "sha256": "b6834bff35b5fa04b344fd6a6955a588707685457fcc7967adf82ca3c98e80ee"
     },
     "weeks/player_scores_w05.json": {
      "bytes": 26440,
-     "sha256": "fd562ab8efa346e0ae0552c152350c2fc80eabbde75333a63f82533f33f4a877"
+     "sha256": "6c322939614912b2c9f2b00c98a0923215eab0c744084790aa218637309d71b2"
     },
     "weeks/player_scores_w06.json": {
      "bytes": 24526,
-     "sha256": "0caa48778b13df870c11b1da0aad0e8770c91b7061b12b90e92509d566c74b47"
+     "sha256": "b7e896832ddbfac8e9b3a29b8d40e72d5ee0f8f00a6a519ca464b5b1e1c95e85"
     },
     "weeks/player_scores_w07.json": {
      "bytes": 24457,
-     "sha256": "08176f0b3c63c2108bea9cb963d2adb3dae51bc7a1424c0dbaf65a18dc9f088e"
+     "sha256": "7fb2e613709ac2a74aed30c83bd8a607df79d5721c925e8c43cf869dd593ef46"
     },
     "weeks/player_scores_w08.json": {
      "bytes": 25048,
-     "sha256": "f707294ba0d038e9105dcb0004afb6d594a7e6a53cae0b0a30f608eade4dd6b9"
+     "sha256": "1c9cf81c0d78e59ecad88f9ee32196c7b601d9306cf0e2ec9e894c0092c84866"
     },
     "weeks/player_scores_w09.json": {
      "bytes": 26440,
-     "sha256": "9aea4a9fa549e7826e10336f13e41ad13db228996588b368fa2c74d692eec6cd"
+     "sha256": "c000e6cd8d7527c6a5977fccafd23a4923d64c50363c33032b239b4f3ee76b6c"
     },
     "weeks/player_scores_w10.json": {
      "bytes": 25535,
-     "sha256": "38b03a969227d1d966dd72bd807f99e28d2773672e871b8cbeba285d12aea4da"
+     "sha256": "d467802e909f7b528030566e6f92313452932ba48547595effbead7c36e60b9f"
     },
     "weeks/player_scores_w11.json": {
      "bytes": 23409,
-     "sha256": "6c2ca7922822a3078fbbb1cb5b7f02bef3aa5643b81128863ac722f2ce25bf4f"
+     "sha256": "3f146e1ac0b0051ce21edd301414ce932e2b788ba530ab7c28c2ce2cbbaf9428"
+    },
+    "weeks/player_scores_w12.json": {
+     "bytes": 28783,
+     "sha256": "a42e93a759ef1bcb121b3d7f655889bf1835236098227279846a1151bd547f2b"
     },
     "weeks/weekly_results_w01.json": {
      "bytes": 26304,
@@ -4633,6 +4637,10 @@
     "weeks/weekly_results_w11.json": {
      "bytes": 25323,
      "sha256": "78f286c074367233cb40575d1cdba463dadc4022fb4bdb2333d10ded8da10281"
+    },
+    "weeks/weekly_results_w12.json": {
+     "bytes": 25902,
+     "sha256": "e16de47b5595f611075d9e0b9c848dc5a35f10a6ed2a523ea159520991de6c01"
     }
    }
   }
@@ -4813,6 +4821,6 @@
    }
   }
  },
- "total_bytes": 29325688,
- "total_files": 1165
+ "total_bytes": 29387683,
+ "total_files": 1167
 }

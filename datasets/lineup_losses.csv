@@ -306,6 +306,7 @@ season,week,stage,team,opponent,score,best_possible,opponent_score,best_lineup_m
 2024,9,regular,Karpet Munchers,Dunbar Dogs,47.7,73.6,55.0,18.6
 2024,8,regular,Manic Moose,Texas Nashvillians,104.6,167.9,149.4,18.5
 2024,5,regular,Blitzkrieg,F-Jackie,124.4,144.4,126.0,18.4
+2026,12,regular,Scooter's Boozers,Couchfire,102.0,152.4,134.0,18.4
 2024,4,regular,Couchfire,Texas Nashvillians,118.7,138.1,119.8,18.3
 2009,2,regular,F-Jackie,Beers,41.0,63.0,45.0,18.0
 2011,12,regular,Karpet Munchers,Ho Train,62.0,111.0,93.0,18.0
@@ -339,6 +340,7 @@ season,week,stage,team,opponent,score,best_possible,opponent_score,best_lineup_m
 2020,1,regular,Blitzkrieg,Da Funk,92.5,110.4,93.8,16.6
 2025,2,regular,Karpet Munchers,OakalDoakals,121.9,142.3,125.8,16.5
 2025,4,regular,Dunbar Dogs,Carter's Commandos,106.2,171.5,155.0,16.5
+2026,12,regular,OakalDoakals,Dunbar Dogs,94.7,115.3,98.8,16.5
 2024,5,regular,Carter's Commandos,Tally Wackers,87.9,123.8,107.5,16.3
 2022,1,regular,Texas Nashvillians,Scooter's Boozers,88.5,141.1,124.9,16.2
 2008,6,regular,Ho Train,Scooter's Boozers,70.0,103.0,87.0,16.0
@@ -441,6 +443,7 @@ season,week,stage,team,opponent,score,best_possible,opponent_score,best_lineup_m
 2015,3,regular,Texas Nashvillians,Beers,83.0,108.0,96.0,12.0
 2023,5,regular,Scooter's Boozers,Couchfire,90.1,117.2,105.2,12.0
 2022,9,regular,Texas Nashvillians,Tally Wackers,84.3,106.0,94.1,11.9
+2026,12,regular,Manic Moose,Da Funk,78.8,134.9,123.0,11.9
 2018,9,regular,Da Funk,Manic Moose,101.7,135.3,123.5,11.8
 2024,2,regular,Da Funk,Scooter's Boozers,108.6,136.1,124.3,11.8
 2019,3,regular,F-Jackie,Couchfire,104.0,132.7,121.1,11.6
