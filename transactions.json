@@ -125234,6 +125234,18 @@
 {
 "season": 2026,
 "week": 13,
+"when": "2026-12-02T06:32:39-05:00",
+"team": "Texas Nashvillians",
+"source": "mfl",
+"action": "drop",
+"channel": "free_agent",
+"player": "Sanders, Raheim",
+"player_id": "17062",
+"position": "RB"
+},
+{
+"season": 2026,
+"week": 13,
 "when": "2026-12-01T07:00:18-05:00",
 "team": "Blitzkrieg",
 "source": "mfl",

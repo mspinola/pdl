@@ -1,6 +1,6 @@
 {
  "league": "PDL",
- "captured": "2026-12-01T17:41:35+00:00",
+ "captured": "2026-12-02T12:52:36+00:00",
  "source": "MyFantasyLeague export API",
  "note": "Responses stored verbatim. Everything derived is rebuilt from these files. Not available without a commissioner login, and therefore absent: message board, calendar, polls.",
  "seasons": {
@@ -4500,7 +4500,7 @@
     },
     "player_scores.json": {
      "bytes": 28783,
-     "sha256": "ae57231ee624e762fee83c496afafa9a7ae981720ecdd538b05b4d58400f10c6"
+     "sha256": "ea0f919cab2e738f9c7b2740ca3a62a8f00450c65ed02be74dcef64ae4d2cccf"
     },
     "players.json": {
      "bytes": 191364,
@@ -4519,24 +4519,24 @@
      "sha256": "6a29a30cad514118e396cb533c3a92bbaee759d4a3d72280125b5b3057d7e39d"
     },
     "rosters.json": {
-     "bytes": 11644,
-     "sha256": "7a1b76707274422c1f1287584428750445919fc75addfc2f1de76f33351e4fc8"
+     "bytes": 11602,
+     "sha256": "4e2aa2250b93ed6b25c1ae18273af642bb8ed090d10f1fb66af37f250cc92a7a"
     },
     "rules.json": {
      "bytes": 8741,
      "sha256": "51acba340dd6bf749d73e9a930d9c217099ead6d448b165666d504ab94254c13"
     },
     "schedule.json": {
-     "bytes": 14663,
-     "sha256": "594b825fcaed4e1a3dd381e88de25589ae05683e61f2bf9abf9ff464909b02c9"
+     "bytes": 14671,
+     "sha256": "9594b3e2e04c7513c8be62c8d100d87ac43ae555a7088b778622b724e97650de"
     },
     "standings.json": {
      "bytes": 2773,
      "sha256": "d9642a5bb71a909d52d4b5125992740a42baf2e656ef3891973f14adb0b11adf"
     },
     "transactions.json": {
-     "bytes": 37094,
-     "sha256": "e8968f6eee87848baa5aa805deea33be1015eb896543ad838984e651a166698b"
+     "bytes": 37184,
+     "sha256": "c1ffa1466188e49a5ec411129aa0e010b7e43a19485a1da40b23196b9c25b6a5"
     },
     "transactions_trade.json": {
      "bytes": 6387,
@@ -4548,23 +4548,23 @@
     },
     "weeks/player_scores_w01.json": {
      "bytes": 28419,
-     "sha256": "b5b8b6bcedea621ea4a6852d35041b4cae687a433626fc88f1c20441a8802be4"
+     "sha256": "7ea8aa725104285807f8976cabc2ffc07e2baebcafdac6dca98b218d0eb32020"
     },
     "weeks/player_scores_w02.json": {
      "bytes": 28520,
-     "sha256": "d0112eab349587873c7b58db63ba3dfa0c9fc937798cd3c754774a26145cda2b"
+     "sha256": "91c332e06882c9f7c77ddd0ca16f83e8a09cf6a967f176541d895693101c6446"
     },
     "weeks/player_scores_w03.json": {
      "bytes": 28319,
-     "sha256": "ca92c1f9a6ff40e7e3177909e25d0a081c1480baa7c831b93a7820342bd8ffeb"
+     "sha256": "c37c4e9fa541943eebcbf1ea4fb49df66075ffd299525f451447bee37c52d766"
     },
     "weeks/player_scores_w04.json": {
      "bytes": 27618,
-     "sha256": "b6834bff35b5fa04b344fd6a6955a588707685457fcc7967adf82ca3c98e80ee"
+     "sha256": "9e570559c1c839da521de1396be73e5eca07d3aa7bbf1a0a43cd534cd99f6bf0"
     },
     "weeks/player_scores_w05.json": {
      "bytes": 26440,
-     "sha256": "6c322939614912b2c9f2b00c98a0923215eab0c744084790aa218637309d71b2"
+     "sha256": "17078f5027b99d2b243857d3999c93f7e551a6f8063f6d06e071503bcf452975"
     },
     "weeks/player_scores_w06.json": {
      "bytes": 24526,
@@ -4592,7 +4592,7 @@
     },
     "weeks/player_scores_w12.json": {
      "bytes": 28783,
-     "sha256": "a42e93a759ef1bcb121b3d7f655889bf1835236098227279846a1151bd547f2b"
+     "sha256": "93f061719f1ad4a81ba59569cb7a6286c0563a0f3266f0c9d251ed9d1b78660f"
     },
     "weeks/weekly_results_w01.json": {
      "bytes": 26304,
@@ -4821,6 +4821,6 @@
    }
   }
  },
- "total_bytes": 29387683,
+ "total_bytes": 29387739,
  "total_files": 1167
 }
