@@ -1047,4 +1047,5 @@ img.peek-img { width: 120px; border-radius: 8px; box-shadow: 0 4px 14px rgba(0, 
   background: var(--surface); border: 1px solid var(--rule); color: var(--ink-2); }
 .swami .mark.right { color: var(--mark); background: var(--mark-soft); border-color: transparent; }
 .swami .mark.wrong { color: var(--warn); background: var(--warn-soft); border-color: transparent; }
+.swami .swami-vault { font: .9rem/1.5 var(--mono, ui-monospace, Menlo, monospace); color: var(--ink-2); border-left: 3px solid var(--rule); margin: .6rem 0; padding: .3rem 0 .3rem .9rem; overflow-wrap: anywhere; }
 .swami-foot { color: var(--ink-3); font: .85rem var(--sans); border-top: 1px solid var(--rule); padding-top: .8rem; margin-top: 2rem; }

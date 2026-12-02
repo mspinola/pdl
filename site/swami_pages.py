@@ -24,6 +24,22 @@ def team(name, teams, depth="../"):
     return f"<a href='{depth}franchises/{slug(name)}.html'>{E(name)}</a>" if name in teams else E(name)
 
 
+def extra_html(lines, teams):
+    """A column section after the games: a paragraph per line, and a run of "> " lines (a letter in
+    the Mailbag, a classic from the vault) as one blockquote, a line each, kept as written."""
+    out, quote = [], []
+    for l_ in lines + [""]:
+        if l_.lstrip().startswith(">"):
+            quote.append(l_.lstrip()[1:].strip())
+            continue
+        if quote:
+            out.append("<blockquote class='swami-vault'>" + "<br>".join(E(q) for q in quote if q) + "</blockquote>")
+            quote = []
+        if l_.strip():
+            out.append(f"<p>{inline(l_, teams)}</p>")
+    return "".join(out)
+
+
 def week_html(season, week, col, marks, teams):
     by_game = {p["game"]: p for p in (marks or {}).get("picks", [])}
     out = [f"<section class='swami-week' id='week-{week}'><h2>Week {WORDS.get(week, week)}</h2>"]
@@ -48,7 +64,7 @@ def week_html(season, week, col, marks, teams):
     if col["byes"]:
         out.append("<h4>Bye weeks</h4><ul>" + "".join(f"<li>{inline(b, teams)}</li>" for b in col["byes"]) + "</ul>")
     for title, lines in col["extra"]:
-        out.append(f"<h4>{E(title)}</h4>" + "".join(f"<p>{inline(l_, teams)}</p>" for l_ in lines if l_.strip()))
+        out.append(f"<h4>{E(title)}</h4>" + extra_html(lines, teams))
     out.append("</section>")
     return "".join(out)
 

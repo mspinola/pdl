@@ -3,7 +3,8 @@
 A weekly segment, revived from the league's 1999 and 2000 sites: the Swami picks every PDL game
 of the coming week, one paragraph per matchup, with a running record on top. The originals are
 `mspinola-site/ffl/ffl2000/comments.html` (the template, final record 46-35) and
-`mspinola-site/pdl/pdl2000/comments.html` (the PDL guest Swami, all caps and R-rated, 49-42).
+`mspinola-site/pdl/pdl2000/comments.html` (the PDL guest Swami, all caps and R-rated, 49-42). The
+guest Swami was the owner of the Dunbar Dogs. His whole column is kept in `docs/swami/vault.md`.
 The tagline is theirs: "It's not who you pick, it's how you pick that matters."
 
 ## Voice
@@ -81,6 +82,7 @@ docs/swami/briefs/2026-w09.md   the facts for the week, one section per game (th
 docs/swami/2026-w09.md          the column: the skeleton from the generator, the prose from the Swami
 docs/swami/cache/2026-w09/      the exports the brief was built from (local, gitignored)
 docs/swami/mailbag.json         the suggestion box letters answered so far, by hashed key (the mailbag)
+docs/swami/vault.md             the PDL 2000 guest Swami's column, every week, exactly as published
 ```
 
 The column has a fixed shape, because the scorer and the site parse it:
@@ -101,6 +103,8 @@ Year to date record: 23 - 17.
 ## Playoff picture        (optional, late season)
 
 ## Mailbag                (optional, a week with a letter worth answering)
+
+## From the vault         (optional, a week with no letter, instead of the Mailbag)
 ```
 
 The generator writes the heading, the record line, every matchup heading in schedule order with
@@ -202,6 +206,30 @@ After writing the section, `mailbag --answer KEY --week N` records the letter in
 `docs/swami/mailbag.json` (it refuses a column with no `## Mailbag` section, and a letter already
 answered), and that file is committed with the week's column. It holds the hashed key, the week
 and the team, nothing from the letter itself.
+
+## From the vault
+
+A week with no letter worth answering gets a classic instead: one entry from the 2000 guest
+Swami's column, `docs/swami/vault.md`, under `## From the vault` at the end of the column. The
+guest Swami was the owner of the Dunbar Dogs, and the column may say so (the team, never a
+person).
+
+- pick an entry that ties to something current: one of this week's games (the same pairing in
+  2000 is the best find), a team in the news this week, or a team that has been giving the
+  Swami grief. F-Jackie is always eligible
+- one or two sentences from the Swami first, in his own voice and rating, saying why this one
+  and where it is from ("2000, week 7, the guest Swami"), then the entry as a blockquote, every
+  line starting with `> `, then at most one line after
+- the entry is quoted **exactly as published**: his spelling, his grammar, his capitals, his
+  language. The rating, the no em dash rule and every other style rule apply to the Swami's
+  own sentences, not to the quote. Do not fix, censor or trim words inside an entry. Quote a
+  whole matchup entry (its heading line and its lines), never a fragment
+- never an entry that carries `[owner]` (week 1 names owners in the original)
+- a classic runs once. Before choosing, read the earlier columns' `## From the vault`
+  sections and skip anything already quoted
+- a week with a Mailbag gets no vault section. One or the other
+
+The page renders the `> ` lines as a quotation, a line each.
 
 ## The board post
 
